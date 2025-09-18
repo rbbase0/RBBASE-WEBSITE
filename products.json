@@ -1,0 +1,530 @@
+[
+  {
+    "name": "Dior B30 Grey Anthracite",
+    "category": "Shoes",
+    "price": 200,
+    "stock": 1,
+    "description": "The Dior B30 Grey Anthracite combines sleek sophistication with modern design.",
+    "image": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/101/078/604/original/1245071_08.jpg.jpeg?width=750"
+  },
+  {
+    "name": "Pink Barca Kit",
+    "category": "Clothing",
+    "price": 35,
+    "stock": 1,
+    "description": "The Barca Pink Kit boasts vibrant pink hues and iconic design elements.",
+    "image": "https://static.wixstatic.com/media/063461_862f6d3dba6f486da5721b13b30be29e~mv2.jpeg/v1/fill/w_980,h_980,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/063461_862f6d3dba6f486da5721b13b30be29e~mv2.jpeg"
+  },
+  {
+    "name": "LV Black Wallet",
+    "category": "Accessories",
+    "price": 20,
+    "stock": 1,
+    "description": "The LV Black Wallet epitomizes refined sophistication with sleek, minimalist design.",
+    "image": "https://cdn-images.farfetch-contents.com/30/95/65/08/30956508_59917481_600.jpg"
+  },
+  {
+    "name": "LV Beanie Grey",
+    "category": "Accessories",
+    "price": 25,
+    "stock": 1,
+    "description": "The LV Beanie Grey features a chic, minimalist design crafted from soft, high-quality fabric.",
+    "image": "https://i.ebayimg.com/images/g/XNQAAOSwaPNniomw/s-l2400.jpg"
+  },
+  {
+    "name": "LV Beanie Black",
+    "category": "Accessories",
+    "price": 25,
+    "stock": 1,
+    "description": "The LV Beanie Black showcases timeless elegance with a sleek black design.",
+    "image": "https://i.pinimg.com/736x/8c/bf/e1/8cbfe1d9b8a3d6c643edf52c8095c25e.jpg"
+  },
+  {
+    "name": "Nike Socks 3P",
+    "category": "Accessories",
+    "price": 10,
+    "stock": 1,
+    "description": "The Nike 3 Pack Socks deliver unbeatable comfort and durability for everyday wear.",
+    "image": "https://img.runningwarehouse.com.au/watermark/rs.php?path=NDFACAW-1.jpg&nw=455"
+  },
+  {
+    "name": "Air Jordan 1 Retro High OG 'Black Toe'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Air+Jordan+1+Retro+High+OG+'Black+Toe'"
+  },
+  {
+    "name": "Nike Air Force 1 Low 'White'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Air+Force+1+Low+'White'"
+  },
+  {
+    "name": "Adidas Yeezy Boost 350 V2 'Zebra'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+Yeezy+Boost+350+V2+'Zebra'"
+  },
+  {
+    "name": "Balenciaga Triple S 'White Red'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Balenciaga+Triple+S+'White+Red'"
+  },
+  {
+    "name": "Gucci Ace Embroidered Sneakers",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Gucci+Ace+Embroidered+Sneakers"
+  },
+  {
+    "name": "Nike Dunk Low 'Panda'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Dunk+Low+'Panda'"
+  },
+  {
+    "name": "Adidas UltraBoost 21 'Core Black'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+UltraBoost+21+'Core+Black'"
+  },
+  {
+    "name": "Christian Louboutin So Kate Pumps",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Christian+Louboutin+So+Kate+Pumps"
+  },
+  {
+    "name": "Nike Air Max 97 'Silver Bullet'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Air+Max+97+'Silver+Bullet'"
+  },
+  {
+    "name": "Off-White x Nike Air Presto 'The Ten'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Off-White+x+Nike+Air+Presto+'The+Ten'"
+  },
+  {
+    "name": "Adidas NMD R1 'OG Black'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+NMD+R1+'OG+Black'"
+  },
+  {
+    "name": "Yeezy Slide 'Core'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Yeezy+Slide+'Core'"
+  },
+  {
+    "name": "Nike Air Jordan 4 Retro 'Black Cat'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Air+Jordan+4+Retro+'Black+Cat'"
+  },
+  {
+    "name": "Balenciaga Speed Trainer 'Black'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Balenciaga+Speed+Trainer+'Black'"
+  },
+  {
+    "name": "Converse Chuck Taylor All Star 'Classic White'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Converse+Chuck+Taylor+All+Star+'Classic+White'"
+  },
+  {
+    "name": "Adidas Superstar 'White Gold'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+Superstar+'White+Gold'"
+  },
+  {
+    "name": "Puma RS-X 'Bold Gold'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Puma+RS-X+'Bold+Gold'"
+  },
+  {
+    "name": "New Balance 990v5 'Grey'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=New+Balance+990v5+'Grey'"
+  },
+  {
+    "name": "Vans Old Skool 'Classic Black'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Vans+Old+Skool+'Classic+Black'"
+  },
+  {
+    "name": "Nike Air VaporMax Flyknit 3 'Black'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Air+VaporMax+Flyknit+3+'Black'"
+  },
+  {
+    "name": "Gucci Rhyton Leather Sneakers",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Gucci+Rhyton+Leather+Sneakers"
+  },
+  {
+    "name": "Adidas ZX 750 'White'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+ZX+750+'White'"
+  },
+  {
+    "name": "Nike React Infinity Run Flyknit 'Black'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+React+Infinity+Run+Flyknit+'Black'"
+  },
+  {
+    "name": "Jordan 11 Retro 'Concord'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Jordan+11+Retro+'Concord'"
+  },
+  {
+    "name": "Reebok Club C 85 'White Green'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Reebok+Club+C+85+'White+Green'"
+  },
+  {
+    "name": "Adidas Forum Low 'White Navy'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+Forum+Low+'White+Navy'"
+  },
+  {
+    "name": "Air Jordan 3 Retro 'White Cement'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Air+Jordan+3+Retro+'White+Cement'"
+  },
+  {
+    "name": "Nike Blazer Mid '77 'Vintage White'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Blazer+Mid+'77+'Vintage+White'"
+  },
+  {
+    "name": "Off-White x Air Jordan 1 'Chicago'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Off-White+x+Air+Jordan+1+'Chicago'"
+  },
+  {
+    "name": "Adidas Gazelle 'Core Black'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+Gazelle+'Core+Black'"
+  },
+  {
+    "name": "Nike LeBron 18 'University Red'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+LeBron+18+'University+Red'"
+  },
+  {
+    "name": "Jordan 5 Retro 'Fire Red'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Jordan+5+Retro+'Fire+Red'"
+  },
+  {
+    "name": "Adidas Samba OG 'White'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+Samba+OG+'White'"
+  },
+  {
+    "name": "Puma Cali 'White'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Puma+Cali+'White'"
+  },
+  {
+    "name": "Nike Air Max 270 'Black'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Air+Max+270+'Black'"
+  },
+  {
+    "name": "Yeezy Boost 700 'Wave Runner'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Yeezy+Boost+700+'Wave+Runner'"
+  },
+  {
+    "name": "Nike ZoomX Vaporfly Next% 'Black'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+ZoomX+Vaporfly+Next%+'Black'"
+  },
+  {
+    "name": "Adidas Continental 80 'White Navy'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+Continental+80+'White+Navy'"
+  },
+  {
+    "name": "Nike Air Jordan 6 Retro 'Infrared'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Air+Jordan+6+Retro+'Infrared'"
+  },
+  {
+    "name": "New Balance 327 'Sport Blue'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=New+Balance+327+'Sport+Blue'"
+  },
+  {
+    "name": "Vans Sk8-Hi 'Checkerboard'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Vans+Sk8-Hi+'Checkerboard'"
+  },
+  {
+    "name": "Nike Cortez 'White Red'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Cortez+'White+Red'"
+  },
+  {
+    "name": "Adidas Nite Jogger 'Black Grey'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+Nite+Jogger+'Black+Grey'"
+  },
+  {
+    "name": "Jordan 12 Retro 'Flu Game'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Jordan+12+Retro+'Flu+Game'"
+  },
+  {
+    "name": "Reebok Classic Leather 'White Red'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Reebok+Classic+Leather+'White+Red'"
+  },
+  {
+    "name": "Puma RS-X\u00b3 'Neon'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Puma+RS-X\u00b3+'Neon'"
+  },
+  {
+    "name": "Nike Air Max 90 'Infrared'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Air+Max+90+'Infrared'"
+  },
+  {
+    "name": "Adidas Y-3 Kaiwa 'Black'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+Y-3+Kaiwa+'Black'"
+  },
+  {
+    "name": "Nike Dunk High 'Syracuse'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Dunk+High+'Syracuse'"
+  },
+  {
+    "name": "Jordan 1 Mid 'Shadow'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Jordan+1+Mid+'Shadow'"
+  },
+  {
+    "name": "Supreme Box Logo Hoodie 'Black'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Supreme+Box+Logo+Hoodie+'Black'"
+  },
+  {
+    "name": "Off-White Diagonal Stripe T-Shirt 'White'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Off-White+Diagonal+Stripe+T-Shirt+'White'"
+  },
+  {
+    "name": "Balenciaga Triple S Logo Hoodie",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Balenciaga+Triple+S+Logo+Hoodie"
+  },
+  {
+    "name": "Gucci GG Supreme Print Shirt",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Gucci+GG+Supreme+Print+Shirt"
+  },
+  {
+    "name": "Nike Tech Fleece Joggers 'Black'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Nike+Tech+Fleece+Joggers+'Black'"
+  },
+  {
+    "name": "Adidas Originals Trefoil Hoodie 'Navy'",
+    "category": "Shoes",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Adidas+Originals+Trefoil+Hoodie+'Navy'"
+  },
+  {
+    "name": "Champion Reverse Weave Hoodie 'Grey'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Champion+Reverse+Weave+Hoodie+'Grey'"
+  },
+  {
+    "name": "Fear of God Essentials T-Shirt 'Tan'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Fear+of+God+Essentials+T-Shirt+'Tan'"
+  },
+  {
+    "name": "Stone Island Reflective Jacket",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Stone+Island+Reflective+Jacket"
+  },
+  {
+    "name": "Bape Shark Hoodie 'Camo'",
+    "category": "Clothing",
+    "price": null,
+    "stock": 0,
+    "description": "",
+    "image": "https://via.placeholder.com/300x300.png?text=Bape+Shark+Hoodie+'Camo'"
+  }
+]
